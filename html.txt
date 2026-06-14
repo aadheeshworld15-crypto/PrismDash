@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry Dash - Custom Worlds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="bg-glow"></div>
+        <div id="bg-grid"></div>
+
+        <div id="progress-wrapper">
+            <div id="progress-bar"></div>
+            <span id="progress-text">0%</span>
+        </div>
+
+        <div id="floor"></div>
+        
+        <div id="player">
+            <div class="cube-inner">
+                <div class="eyes-container">
+                    <div class="eye left"></div>
+                    <div class="eye right"></div>
+                </div>
+                <div class="mouth"></div>
+            </div>
+        </div>
+        
+        <div id="ui-layer">
+            <div>Score: <span id="score">0</span></div>
+            <div>Best: <span id="best">0</span></div>
+        </div>
+
+        <div id="screen-overlay">
+            <h1 id="menu-title">PRISM DASH</h1>
+            
+            <div id="level-chooser-container">
+                <button id="prev-level-btn" class="nav-btn">&lt;</button>
+                <div id="level-card">
+                    <div id="chooser-level-num">LEVEL 1</div>
+                    <div id="chooser-level-name">PEBBLE PATH</div>
+                </div>
+                <button id="next-level-btn" class="nav-btn">&gt;</button>
+            </div>
+
+            <button id="start-btn">PLAY</button>
+
+            <div id="leaderboard-container">
+                <h3>🏆 LOCAL LEADERBOARD</h3>
+                <ol id="leaderboard-list">
+                    <li><span class="rank-name">Empty</span><span class="rank-score">0</span></li>
+                    <li><span class="rank-name">Empty</span><span class="rank-score">0</span></li>
+                    <li><span class="rank-name">Empty</span><span class="rank-score">0</span></li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
